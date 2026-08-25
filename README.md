@@ -58,7 +58,7 @@ MeCom is a multi-vendor e-commerce marketplace built with **Laravel 10**. It all
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/mecom.git
+git clone https://github.com/CodeWithManan/mecom.git
 cd mecom
 
 # Install PHP dependencies
