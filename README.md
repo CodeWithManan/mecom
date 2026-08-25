@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MeCom — Multi-Vendor E-Commerce Marketplace
 
 MeCom is a multi-vendor e-commerce marketplace built with **Laravel 10**. It allows multiple vendors to register, manage their own products and orders, while admins oversee the entire platform — categories, brands, shipping, coupons, blog, and site settings — from a dedicated backend panel.
@@ -137,7 +136,3 @@ Contributions are welcome. Fork the repo, create a feature branch, and open a pu
 ## 📄 License
 
 This project is open-sourced software.
-=======
-# mecom
-Multi-vendor e-commerce platform built with Laravel — supports vendor registration, product management, orders, and a unified marketplace for buyers and sellers.
->>>>>>> 7e96e975df3d64b3c3fdb74c770e18d2f4ee0865
